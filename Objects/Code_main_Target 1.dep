@@ -1,0 +1,160 @@
+Dependencies for Project 'Code_main', Target 'Target 1': (DO NOT MODIFY !)
+CompilerVersion: 6140000::V6.14::ARMCLANG
+F (.\main.c)(0x68CE474C)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/main.o -MD)
+I (system_init.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+I (GPIO.h)(0x68CE46D2)
+I (Key.h)(0x68CE46D2)
+I (Timer.h)(0x68CE46D2)
+I (UART.h)(0x68CE46D2)
+I (debug.h)(0x68CE44F2)
+I (Rada_2460.h)(0x68CE46D2)
+F (.\AFIO.c)(0x68C94250)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/afio.o -MD)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+F (.\system_init.c)(0x68CE44F2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/system_init.o -MD)
+I (system_init.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+I (GPIO.h)(0x68CE46D2)
+I (Key.h)(0x68CE46D2)
+I (Timer.h)(0x68CE46D2)
+I (UART.h)(0x68CE46D2)
+I (debug.h)(0x68CE44F2)
+F (.\system_init.h)(0x68CE46D2)()
+F (.\GPIO.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/gpio.o -MD)
+I (GPIO.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+F (.\GPIO.h)(0x68CE46D2)()
+F (.\UART.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/uart.o -MD)
+I (UART.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+F (.\UART.h)(0x68CE46D2)()
+F (.\Timer.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/timer.o -MD)
+I (Timer.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+I (UART.h)(0x68CE46D2)
+I (key.h)(0x68CE46D2)
+F (.\Timer.h)(0x68CE46D2)()
+F (.\interupt.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/interupt.o -MD)
+I (interupt.h)(0x68CADDB9)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stddef.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+I (UART.h)(0x68CE46D2)
+I (debug.h)(0x68CE44F2)
+F (.\interupt.h)(0x68CADDB9)()
+F (.\Key.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/key.o -MD)
+I (Key.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+F (.\Key.h)(0x68CE46D2)()
+F (.\Rada_2460.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/rada_2460.o -MD)
+I (Rada_2460.h)(0x68CE46D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+I (UART.h)(0x68CE46D2)
+I (debug.h)(0x68CE44F2)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\string.h)(0x5ED619F4)
+F (.\Rada_2460.h)(0x68CE46D2)()
+F (.\debug.c)(0x68CE46D2)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/debug.o -MD)
+I (debug.h)(0x68CE44F2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)
+F (.\debug.h)(0x68CE44F2)()
+F (RTE\Device\SN34F788F\startup_SN34F780.s)(0x68C94250)(--target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -masm=auto -c-gdwarf-3-I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-Wa,armasm,--pd,"__UVISION_VERSION SETA 531" -Wa,armasm,--pd,"_RTE_ SETA 1" -Wa,armasm,--pd,"SN34F780 SETA 1" -Wa,armasm,--pd,"_RTE_ SETA 1"-o ./objects/startup_sn34f780.o)
+F (RTE\Device\SN34F788F\system_SN34F780.c)(0x68C94250)(-xc -std=c99 --target=arm-arm-none-eabi -mcpu=cortex-m4 -mfpu=fpv4-sp-d16 -mfloat-abi=hard -c-fno-rtti -funsigned-char -fshort-enums -fshort-wchar-gdwarf-3 -O1 -ffunction-sections -Wno-packed -Wno-missing-variable-declarations -Wno-missing-prototypes -Wno-missing-noreturn -Wno-sign-conversion -Wno-nonportable-include-path -Wno-reserved-id-macro -Wno-unused-macros -Wno-documentation-unknown-command -Wno-documentation -Wno-license-management -Wno-parentheses-equality -I./RTE/_Target_1-ID:/User_App/Kelic_Arm_V5/Arm/Packs/ARM/CMSIS/5.7.0/CMSIS/Core/Include-ID:/User_App/Kelic_Arm_V5/Arm/Packs/SONiX/SN34F7_DFP/2.0.4/Device/Include-D__UVISION_VERSION="531" -D_RTE_ -DSN34F780 -D_RTE_-o ./objects/system_sn34f780_1.o -MD)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\stdint.h)(0x5ED619F4)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\SN34F780.h)(0x65AA527E)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\core_cm4.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_version.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_compiler.h)(0x5E8314D2)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\cmsis_armclang.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_compat.h)(0x5E0CD0FC)
+I (D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\include\arm_acle.h)(0x5E0CD128)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include\mpu_armv7.h)(0x5E8EDF32)
+I (D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include\system_SN34F780.h)(0x64FEC828)

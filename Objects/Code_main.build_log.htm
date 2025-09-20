@@ -1,0 +1,312 @@
+<html>
+<body>
+<pre>
+<h1>µVision Build Log</h1>
+<h2>Tool Versions:</h2>
+IDE-Version: µVision V5.31.0.0
+Copyright (C) 2020 ARM Ltd and ARM Germany GmbH. All rights reserved.
+License Information: jfjfjjf djjd djdj jdjd kd , acbf touota, LIC=D0D7S-LX95Q-740S0-BV3GK-ANN0W-52A25
+ 
+Tool Versions:
+Toolchain:       MDK-ARM Plus  Version: 5.31.0.0
+Toolchain Path:  D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\Bin
+C Compiler:      ArmClang.exe V6.14
+Assembler:       Armasm.exe V6.14
+Linker/Locator:  ArmLink.exe V6.14
+Library Manager: ArmAr.exe V6.14
+Hex Converter:   FromElf.exe V6.14
+CPU DLL:         SARMCM3.DLL V5.31.0.0
+Dialog DLL:      DCM.DLL V1.17.3.0
+Target DLL:      SNLINK\SNLINK.dll V1.0.0.4
+Dialog DLL:      TCM.DLL V1.46.0.0
+ 
+<h2>Project:</h2>
+C:\Users\VANHIEN\Downloads\Code_Main\Code_main.uvprojx
+Project File Date:  09/20/2025
+
+<h2>Output:</h2>
+*** Using Compiler 'V6.14', folder: 'D:\User_App\Kelic_Arm_V5\ARM\ARMCLANG\Bin'
+Rebuild target 'Target 1'
+Note: source file 'RTE\Device\SN34F788F\system_SN34F780.c' - object file renamed from '.\Objects\system_SN34F780.o' to '.\Objects\system_sn34f780_1.o'.
+interupt.c(70): error: missing ')' after 'defined'
+    #if defined(UART0) && defined(UART0->IER)
+                                       ^
+interupt.c(70): note: to match this '('
+    #if defined(UART0) && defined(UART0->IER)
+                                 ^
+interupt.c(85): error: missing ')' after 'defined'
+#if defined(UART0) && defined(UART0->STATUS)
+                                   ^
+interupt.c(85): note: to match this '('
+#if defined(UART0) && defined(UART0->STATUS)
+                             ^
+interupt.c(97): error: missing ')' after 'defined'
+#if defined(UART0) && defined(UART0->INTCLR)
+                                   ^
+interupt.c(97): note: to match this '('
+#if defined(UART0) && defined(UART0->INTCLR)
+                             ^
+3 errors generated.
+compiling interupt.c...
+Timer.c(7): warning: implicit declaration of function 'TIMER_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    TIMER_Init(TIMER0, 1000); // 1ms tick
+    ^
+Timer.c(7): error: use of undeclared identifier 'TIMER0'
+    TIMER_Init(TIMER0, 1000); // 1ms tick
+               ^
+Timer.c(8): error: use of undeclared identifier 'TIMER0_IRQn'; did you mean 'TIMER0_Init'?
+    NVIC_EnableIRQ(TIMER0_IRQn);
+                   ^~~~~~~~~~~
+                   TIMER0_Init
+Timer.c(6): note: 'TIMER0_Init' declared here
+void TIMER0_Init(void) {
+     ^
+Timer.c(12): warning: implicit declaration of function 'TIMER_GetIntStatus' is invalid in C99 [-Wimplicit-function-declaration]
+    if (TIMER_GetIntStatus(TIMER0)) {
+        ^
+Timer.c(12): error: use of undeclared identifier 'TIMER0'
+    if (TIMER_GetIntStatus(TIMER0)) {
+                           ^
+Timer.c(13): warning: implicit declaration of function 'TIMER_ClearInt' is invalid in C99 [-Wimplicit-function-declaration]
+        TIMER_ClearInt(TIMER0);
+        ^
+Timer.c(13): error: use of undeclared identifier 'TIMER0'
+        TIMER_ClearInt(TIMER0);
+                       ^
+Timer.c(16): warning: implicit declaration of function 'UART_SendData' is invalid in C99 [-Wimplicit-function-declaration]
+            UART_SendData(UART0, 0x55); // G?i l?nh radar
+            ^
+Timer.c(16): error: use of undeclared identifier 'UART0'
+            UART_SendData(UART0, 0x55); // G?i l?nh radar
+                          ^
+4 warnings and 5 errors generated.
+compiling Timer.c...
+GPIO.c(6): warning: implicit declaration of function 'GPIO_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_Init(LED1_PORT, LED1_PIN, GPIO_MODE_OUTPUT);
+    ^
+GPIO.c(6): error: use of undeclared identifier 'GPIOA'
+    GPIO_Init(LED1_PORT, LED1_PIN, GPIO_MODE_OUTPUT);
+              ^
+./GPIO.h(6): note: expanded from macro 'LED1_PORT'
+#define LED1_PORT   GPIOA
+                    ^
+GPIO.c(6): error: use of undeclared identifier 'GPIO_MODE_OUTPUT'
+    GPIO_Init(LED1_PORT, LED1_PIN, GPIO_MODE_OUTPUT);
+                                   ^
+GPIO.c(7): warning: implicit declaration of function 'GPIO_ClrBit' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_ClrBit(LED1_PORT, LED1_PIN);   // T?t LED ban d?u
+    ^
+GPIO.c(7): error: use of undeclared identifier 'GPIOA'
+    GPIO_ClrBit(LED1_PORT, LED1_PIN);   // T?t LED ban d?u
+                ^
+./GPIO.h(6): note: expanded from macro 'LED1_PORT'
+#define LED1_PORT   GPIOA
+                    ^
+2 warnings and 3 errors generated.
+compiling GPIO.c...
+system_init.c(9): warning: implicit declaration of function 'SystemClock_Config' is invalid in C99 [-Wimplicit-function-declaration]
+    SystemClock_Config();
+    ^
+system_init.c(12): warning: implicit declaration of function 'GPIO_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_Init();
+    ^
+system_init.c(18): warning: implicit declaration of function 'UART_DMA_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_DMA_Init();
+    ^
+system_init.c(24): warning: implicit declaration of function 'Timer_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    Timer_Init();
+    ^
+system_init.c(33): error: conflicting types for 'SystemClock_Config'
+void SystemClock_Config(void)
+     ^
+system_init.c(9): note: previous implicit declaration is here
+    SystemClock_Config();
+    ^
+system_init.c(37): error: use of undeclared identifier 'M0P_CLOCK'
+    M0P_CLOCK->CR = (1 << 0); // b?t HIRC
+    ^
+system_init.c(38): error: use of undeclared identifier 'M0P_CLOCK'
+    while (!(M0P_CLOCK->CR & (1 << 1))); // ch? HIRC ?n d?nh
+             ^
+system_init.c(41): error: use of undeclared identifier 'M0P_CLOCK'
+    M0P_CLOCK->CFGR = (M0P_CLOCK->CFGR & ~0x03) | 0x01;
+    ^
+system_init.c(41): error: use of undeclared identifier 'M0P_CLOCK'
+    M0P_CLOCK->CFGR = (M0P_CLOCK->CFGR & ~0x03) | 0x01;
+                       ^
+4 warnings and 5 errors generated.
+compiling system_init.c...
+UART.c(8): warning: implicit declaration of function 'UART_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_Init(UART0, 115200);
+    ^
+UART.c(8): error: use of undeclared identifier 'UART0'
+    UART_Init(UART0, 115200);
+              ^
+UART.c(10): warning: implicit declaration of function 'DMA_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    DMA_Init(DMA_CH2, (uint32_t)radar_rx_buf, sizeof(radar_rx_buf));
+    ^
+UART.c(10): error: use of undeclared identifier 'DMA_CH2'
+    DMA_Init(DMA_CH2, (uint32_t)radar_rx_buf, sizeof(radar_rx_buf));
+             ^
+UART.c(11): warning: implicit declaration of function 'DMA_Enable' is invalid in C99 [-Wimplicit-function-declaration]
+    DMA_Enable(DMA_CH2);
+    ^
+UART.c(11): error: use of undeclared identifier 'DMA_CH2'
+    DMA_Enable(DMA_CH2);
+               ^
+UART.c(12): warning: implicit declaration of function 'UART_EnableDMA' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_EnableDMA(UART0, UART_DMA_RX);
+    ^
+UART.c(12): error: use of undeclared identifier 'UART0'
+    UART_EnableDMA(UART0, UART_DMA_RX);
+                   ^
+UART.c(12): error: use of undeclared identifier 'UART_DMA_RX'
+    UART_EnableDMA(UART0, UART_DMA_RX);
+                          ^
+UART.c(14): error: use of undeclared identifier 'DMA_IRQn'
+    NVIC_EnableIRQ(DMA_IRQn);
+                   ^
+UART.c(18): warning: implicit declaration of function 'DMA_GetIntStatus' is invalid in C99 [-Wimplicit-function-declaration]
+    if (DMA_GetIntStatus(DMA_CH2)) {
+        ^
+UART.c(18): error: use of undeclared identifier 'DMA_CH2'
+    if (DMA_GetIntStatus(DMA_CH2)) {
+                         ^
+UART.c(19): warning: implicit declaration of function 'DMA_ClearInt' is invalid in C99 [-Wimplicit-function-declaration]
+        DMA_ClearInt(DMA_CH2);
+        ^
+UART.c(19): error: use of undeclared identifier 'DMA_CH2'
+        DMA_ClearInt(DMA_CH2);
+                     ^
+6 warnings and 8 errors generated.
+compiling UART.c...
+main.c(113): error: unknown type name '__irq'
+__irq void HardFault_Handler(void)
+^
+1 error generated.
+compiling main.c...
+AFIO.c(805): warning: unknown attribute 'at' ignored [-Wunknown-attributes]
+const uint32_t BL_PFPA_UTXD0                            __attribute__((at(0x000001E0))) = (P18_IS_UTXD0(P1_AFIO1_VAL) << 3) |\
+                                                                       ^
+AFIO.c(815): warning: unknown attribute 'at' ignored [-Wunknown-attributes]
+const uint32_t BL_PFPA_URXD0                            __attribute__((at(0x000001E4))) = (P10_IS_URXD0(P1_AFIO0_VAL) << 3) |\
+                                                                       ^
+2 warnings generated.
+compiling AFIO.c...
+Key.c(7): warning: implicit declaration of function 'GPIO_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_Init(KEY0_PORT, KEY0_PIN, GPIO_MODE_INPUT);
+    ^
+Key.c(7): error: use of undeclared identifier 'GPIOB'
+    GPIO_Init(KEY0_PORT, KEY0_PIN, GPIO_MODE_INPUT);
+              ^
+./Key.h(6): note: expanded from macro 'KEY0_PORT'
+#define KEY0_PORT   GPIOB
+                    ^
+Key.c(7): error: use of undeclared identifier 'GPIO_MODE_INPUT'
+    GPIO_Init(KEY0_PORT, KEY0_PIN, GPIO_MODE_INPUT);
+                                   ^
+Key.c(8): warning: implicit declaration of function 'GPIO_EnablePullup' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_EnablePullup(KEY0_PORT, KEY0_PIN);
+    ^
+Key.c(8): error: use of undeclared identifier 'GPIOB'
+    GPIO_EnablePullup(KEY0_PORT, KEY0_PIN);
+                      ^
+./Key.h(6): note: expanded from macro 'KEY0_PORT'
+#define KEY0_PORT   GPIOB
+                    ^
+Key.c(11): warning: implicit declaration of function 'GPIO_EXTIConfig' is invalid in C99 [-Wimplicit-function-declaration]
+    GPIO_EXTIConfig(KEY0_PORT, KEY0_PIN, GPIO_FALL_EDGE);
+    ^
+Key.c(11): error: use of undeclared identifier 'GPIOB'
+    GPIO_EXTIConfig(KEY0_PORT, KEY0_PIN, GPIO_FALL_EDGE);
+                    ^
+./Key.h(6): note: expanded from macro 'KEY0_PORT'
+#define KEY0_PORT   GPIOB
+                    ^
+Key.c(11): error: use of undeclared identifier 'GPIO_FALL_EDGE'
+    GPIO_EXTIConfig(KEY0_PORT, KEY0_PIN, GPIO_FALL_EDGE);
+                                         ^
+Key.c(12): error: use of undeclared identifier 'PORTB_IRQn'
+    NVIC_EnableIRQ(PORTB_IRQn);
+                   ^
+Key.c(16): warning: implicit declaration of function 'GPIO_GetIntStatus' is invalid in C99 [-Wimplicit-function-declaration]
+    if (GPIO_GetIntStatus(KEY0_PORT, KEY0_PIN)) {
+        ^
+Key.c(16): error: use of undeclared identifier 'GPIOB'
+    if (GPIO_GetIntStatus(KEY0_PORT, KEY0_PIN)) {
+                          ^
+./Key.h(6): note: expanded from macro 'KEY0_PORT'
+#define KEY0_PORT   GPIOB
+                    ^
+Key.c(17): warning: implicit declaration of function 'GPIO_ClearInt' is invalid in C99 [-Wimplicit-function-declaration]
+        GPIO_ClearInt(KEY0_PORT, KEY0_PIN);
+        ^
+Key.c(17): error: use of undeclared identifier 'GPIOB'
+        GPIO_ClearInt(KEY0_PORT, KEY0_PIN);
+                      ^
+./Key.h(6): note: expanded from macro 'KEY0_PORT'
+#define KEY0_PORT   GPIOB
+                    ^
+5 warnings and 8 errors generated.
+compiling Key.c...
+Rada_2460.c(10): warning: implicit declaration of function 'UART_SendData' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_SendData(UART0, cmd);
+    ^
+Rada_2460.c(10): error: use of undeclared identifier 'UART0'
+    UART_SendData(UART0, cmd);
+                  ^
+Rada_2460.c(28): warning: implicitly declaring library function 'sprintf' with type 'int (char *, const char *, ...)' [-Wimplicit-function-declaration]
+                sprintf(tmp, "%02X ", buf[3 + i]);
+                ^
+Rada_2460.c(28): note: include the header <stdio.h> or explicitly provide a declaration for 'sprintf'
+2 warnings and 1 error generated.
+compiling Rada_2460.c...
+debug.c(5): warning: implicit declaration of function 'UART_Init' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_Init(UART1, 115200);  // UART1 cho debug
+    ^
+debug.c(5): error: use of undeclared identifier 'UART1'
+    UART_Init(UART1, 115200);  // UART1 cho debug
+              ^
+debug.c(9): warning: implicit declaration of function 'UART_SendString' is invalid in C99 [-Wimplicit-function-declaration]
+    UART_SendString(UART1, msg);
+    ^
+debug.c(9): error: use of undeclared identifier 'UART1'
+    UART_SendString(UART1, msg);
+                    ^
+2 warnings and 2 errors generated.
+compiling debug.c...
+assembling startup_SN34F780.s...
+compiling system_SN34F780.c...
+".\Objects\Code_main.axf" - 36 Error(s), 27 Warning(s).
+
+<h2>Software Packages used:</h2>
+
+Package Vendor: ARM
+                http://www.keil.com/pack/ARM.CMSIS.5.7.0.pack
+                ARM.CMSIS.5.7.0
+                CMSIS (Cortex Microcontroller Software Interface Standard)
+   * Component: CORE Version: 5.4.0
+
+Package Vendor: SONiX
+                https://liveupdate.sonix.com.tw/sonix/develop_tool/MCU/DFP/SONiX.SN34F7_DFP.2.0.4.pack
+                SONiX.SN34F7_DFP.2.0.4
+                SONiX SN34F7 Series Device Support and Examples
+   * Component: Startup Version: 2.0.2
+
+<h2>Collection of Component include folders:</h2>
+  .\RTE\_Target_1
+  D:\User_App\Kelic_Arm_V5\Arm\Packs\ARM\CMSIS\5.7.0\CMSIS\Core\Include
+  D:\User_App\Kelic_Arm_V5\Arm\Packs\SONiX\SN34F7_DFP\2.0.4\Device\Include
+
+<h2>Collection of Component Files used:</h2>
+
+   * Component: ARM::CMSIS:CORE:5.4.0
+
+   * Component: SONiX::Device:Startup:2.0.2
+      Source file:   Device\Source\ARM\startup_SN34F780.s
+      Source file:   Device\Source\system_SN34F780.c
+Target not created.
+Build Time Elapsed:  00:00:01
+</pre>
+</body>
+</html>
